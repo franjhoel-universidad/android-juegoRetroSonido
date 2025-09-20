@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">RetroGame</string>
+    <string name="game_title">RETRO ARCADE</string>
+    <string name="play_button">JUGAR</string>
+    <string name="high_score">MEJOR PUNTUACIÓN</string>
+    <string name="settings">CONFIGURACIÓN</string>
+    <string name="exit">SALIR</string>
+    <string name="game_over">GAME OVER</string>
+    <string name="final_score">Puntuación Final:</string>
+    <string name="new_high_score">¡NUEVA MEJOR PUNTUACIÓN!</string>
+    <string name="restart">REINTENTAR</string>
+    <string name="main_menu">MENÚ PRINCIPAL</string>
+    <string name="level">Nivel:</string>
+    <string name="score">Puntuación:</string>
+    <string name="health">Vida:</string>
+    <string name="paused">PAUSADO</string>
+    <string name="resume">CONTINUAR</string>
+    <string name="sound_on">Sonido: ON</string>
+    <string name="sound_off">Sonido: OFF</string>
+    <string name="instructions">Usa el joystick para moverte y evita los enemigos rojos. Recoge los ítems amarillos y los power-ups especiales.</string>
+</resources>
